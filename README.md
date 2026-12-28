@@ -8,8 +8,8 @@ It is intentionally separate from TeslaMate's dedicated Grafana instance at
 
 ## Services
 
-- Grafana `13.1.1` on container port `3000`
-- PostgreSQL `17.4`
+- Grafana `13.1.13` on container port `3000`
+- PostgreSQL `17.12`
 - Grafana Clock panel `3.2.2`, retained for the UniFi dashboard
 
 The PostgreSQL service has no published host port. Grafana is reachable only

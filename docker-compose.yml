@@ -1,6 +1,6 @@
 services:
   grafana:
-    image: grafana/grafana:13.1.1
+    image: grafana/grafana:13.1.13
     restart: unless-stopped
     labels:
       coolify.traefik.middlewares: lan-only@file
@@ -29,7 +29,7 @@ services:
       - "3000"
 
   grafana-db:
-    image: postgres:17.11
+    image: postgres:17.12
     restart: unless-stopped
     environment:
       POSTGRES_USER: postgres
